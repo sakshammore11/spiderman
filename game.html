@@ -53602,7 +53602,7 @@ GFX.init = function () {
   GFX.camera.position.set(0, 120, 200);
   GFX.scene.add(GFX.camera);
 
-  const q = SM.Q.has('q') ? parseInt(SM.Q.get('q'), 10) : 1; SM.quality = U.clamp(q | 0, 0, 2);
+  const q = SM.Q.has('q') ? parseInt(SM.Q.get('q'), 10) : 2; SM.quality = U.clamp(q | 0, 0, 2);
   SM.tod = SM.Q.has('tod') ? U.clamp(parseInt(SM.Q.get('tod'), 10) | 0, 0, 2) : 0;
   GFX.patchFog();
 
